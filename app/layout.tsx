@@ -86,7 +86,7 @@ export const metadata: Metadata = {
     title: "OnyeAkụkọ | Breaking News, Nigerian News & Global Updates",
     description: "Get the latest breaking News, Nigerian News, politics, business, and global updates curated by AI. Stay informed with OnyeAkụkọ's credible news aggregator.",
     images: ["/Group728.png"],
-    creator: "@OnyeAkuko",
+    creator: "@_OnyeAkuko",
   },
   robots: {
     index: true,
