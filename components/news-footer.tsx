@@ -18,7 +18,7 @@ export function NewsFooter() {
           {/* Social Links */}
           <div className="flex items-center gap-4">
             <a
-              href="https://x.com/OnyeAkuko"
+              href="https://x.com/_OnyeAkuko"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 text-xs font-black uppercase tracking-widest text-foreground hover:text-[#e59c6a] transition-colors border border-border px-4 py-2 hover:border-[#e59c6a]/40 bg-background/50"
